@@ -31,12 +31,12 @@ logger = logging.getLogger(__name__)
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-MONGODB_URI = os.getenv("MONGODB_URI")
-DATABASE_NAME = os.getenv("DATABASE_NAME", "attack_bot")
-API_URL = os.getenv("API_URL")
-API_KEY = os.getenv("API_KEY")
-ADMIN_IDS = [int(id.strip()) for id in os.getenv("ADMIN_IDS", "1793697840").split(",")]
+BOT_TOKEN = ("7149714912:AAGiNT7-LuT4aWGH93l-o5k1mLDISK00Nfg")
+MONGODB_URI = ("mongodb+srv://darklordxyt5_db_user:OvNCcvS2bpGo5fCp@blacky.qcxw8sv.mongodb.net/?appName=blacky")
+DATABASE_NAME = ("DATABASE_NAME", "attack_bot")
+API_URL = ("https://api.nightmare-stresser.com")
+API_KEY = ("663320-pPwSlQG1mhzEly18K0l9Aa70wze29X7M")
+ADMIN_IDS = [int(id.strip()) for id in ("5879540185").split(",")]
 
 # Blocked ports (must match backend)
 BLOCKED_PORTS = {8700, 20000, 443, 17500, 9031, 20002, 20001}
