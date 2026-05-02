@@ -1,0 +1,7 @@
+BOT_TOKEN=7149714912:AAGiNT7-LuT4aWGH93l-o5k1mLDISK00Nfg
+MONGODB_URI=mongodb+srv://darklordxyt5_db_user:OvNCcvS2bpGo5fCp@blacky.qcxw8sv.mongodb.net/?appName=blacky
+DATABASE_NAME=mogodb
+API_URL=https://api.nightmare-stresser.com
+API_KEY=663320-pPwSlQG1mhzEly18K0l9Aa70wze29X7M 
+ADMIN_IDS=5879540185
+```
